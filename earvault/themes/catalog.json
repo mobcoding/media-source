@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 4,
+  "catalogVersion": 5,
   "items": [
     {
       "id": "midnight_sapphire",
+      "requires_rewarded_ad": true,
       "name": "Midnight Sapphire",
       "kind": "style",
       "renderer": "vinyl",
@@ -123,6 +124,7 @@
     },
     {
       "id": "colorful_frenzy",
+      "requires_rewarded_ad": true,
       "name": "Colorful Frenzy",
       "kind": "style",
       "renderer": "vinyl",
@@ -394,6 +396,7 @@
     },
     {
       "id": "glacier_aurora",
+      "requires_rewarded_ad": true,
       "name": "Glacier Aurora",
       "kind": "style",
       "renderer": "dynamic",
@@ -624,6 +627,7 @@
     },
     {
       "id": "cybernetics",
+      "requires_rewarded_ad": true,
       "name": "Cybernetics",
       "kind": "style",
       "renderer": "static",
@@ -673,6 +677,7 @@
     },
     {
       "id": "guitar_girl",
+      "requires_rewarded_ad": true,
       "name": "Guitar Girl",
       "kind": "style",
       "renderer": "dynamic",
@@ -722,6 +727,7 @@
     },
     {
       "id": "kitty_spin",
+      "requires_rewarded_ad": true,
       "name": "Kitty Spin",
       "kind": "style",
       "renderer": "dynamic",
@@ -877,6 +883,7 @@
     },
     {
       "id": "music_lab",
+      "requires_rewarded_ad": true,
       "name": "Music Lab",
       "kind": "style",
       "renderer": "round",
@@ -1089,6 +1096,7 @@
     },
     {
       "id": "sonic_boom",
+      "requires_rewarded_ad": true,
       "name": "Sonic Boom",
       "kind": "style",
       "renderer": "vinyl",
@@ -1151,6 +1159,7 @@
     },
     {
       "id": "deep_space",
+      "requires_rewarded_ad": true,
       "name": "Deep Space",
       "kind": "style",
       "renderer": "dynamic",
@@ -1324,6 +1333,7 @@
     },
     {
       "id": "vinyl_sunset",
+      "requires_rewarded_ad": true,
       "name": "Vinyl Sunset",
       "kind": "style",
       "renderer": "dynamic",
@@ -1373,6 +1383,7 @@
     },
     {
       "id": "crimson_moon",
+      "requires_rewarded_ad": true,
       "name": "Crimson Moon",
       "kind": "style",
       "renderer": "round",
@@ -1430,6 +1441,7 @@
     },
     {
       "id": "electric_night",
+      "requires_rewarded_ad": true,
       "name": "Electric Night",
       "kind": "style",
       "renderer": "round",
@@ -1487,6 +1499,7 @@
     },
     {
       "id": "pumpkin_spell",
+      "requires_rewarded_ad": true,
       "name": "Pumpkin Spell",
       "kind": "style",
       "renderer": "dynamic",
