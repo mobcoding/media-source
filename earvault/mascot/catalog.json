@@ -263,6 +263,7 @@
     },
     {
       "id": "bsod",
+      "requires_rewarded_ad": true,
       "names": {
         "en": "BSOD",
         "zh": "蓝屏仔"
@@ -274,6 +275,7 @@
     },
     {
       "id": "null_signal",
+      "requires_rewarded_ad": true,
       "names": {
         "en": "Null Signal",
         "zh": "空信号"
@@ -381,6 +383,7 @@
     },
     {
       "id": "whale",
+      "requires_rewarded_ad": true,
       "names": {
         "zh": "云海鲸",
         "en": "Cloud Whale",
@@ -592,6 +595,7 @@
     },
     {
       "id": "dandelion_pilot",
+      "requires_rewarded_ad": true,
       "names": {
         "zh": "蒲公英伞兵",
         "en": "Dandelion Parachutist",
@@ -746,6 +750,7 @@
     },
     {
       "id": "grand_piano",
+      "requires_rewarded_ad": true,
       "names": {
         "zh": "三角钢琴",
         "en": "Grand Piano",
@@ -822,6 +827,7 @@
     },
     {
       "id": "crank_music_box",
+      "requires_rewarded_ad": true,
       "names": {
         "zh": "手摇八音盒",
         "en": "Crank Music Box",
