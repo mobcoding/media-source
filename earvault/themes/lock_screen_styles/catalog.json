@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "line_flash",
+      "name": "Line Flash",
+      "renderer": "dynamic",
+      "assets": {
+        "background_video": {
+          "path": "lock_screen_styles/line_flash/v1/background_video.mp4",
+          "bytes": 4614889,
+          "sha256": "3fd972c168a6d94b6a3266a7846a2499854e9829aa1e1cc3d20125894c5720e0"
+        },
+        "preview": {
+          "path": "lock_screen_styles/line_flash/v1/preview.webp",
+          "bytes": 21028,
+          "sha256": "73b1e44ce170af5f47b87254a83d18be161d054b5dca8ccc1e617556199f7ce2"
+        },
+        "preview_video": {
+          "path": "lock_screen_styles/line_flash/v1/preview_video.mp4",
+          "bytes": 910519,
+          "sha256": "3e737b4876004bb7d975461d0b2ece708b9253fdb4bc1a2ff0ef31e107ea957d"
+        }
+      }
+    },
+    {
+      "id": "blue_flash",
+      "name": "Blue Flash",
+      "renderer": "dynamic",
+      "assets": {
+        "background_video": {
+          "path": "lock_screen_styles/blue_flash/v1/background_video.mp4",
+          "bytes": 3345495,
+          "sha256": "05ae46982481d7fa73656c15b5b92dfaa04a62e909b86ffa8fe2a7330ddb47cb"
+        },
+        "preview": {
+          "path": "lock_screen_styles/blue_flash/v1/preview.webp",
+          "bytes": 28068,
+          "sha256": "8cd21f6f5f2d2e2c81c9f977f1d9f6df9ab8b9535d311c578406a04839148eec"
+        },
+        "preview_video": {
+          "path": "lock_screen_styles/blue_flash/v1/preview_video.mp4",
+          "bytes": 961822,
+          "sha256": "b9ee57e0e6594b242f42f6c373c76f4af32a09fd96fae8fa9fbff20b42a755fb"
+        }
+      }
+    },
+    {
+      "id": "golden_pulse",
+      "name": "Golden Pulse",
+      "renderer": "dynamic",
+      "assets": {
+        "background_video": {
+          "path": "lock_screen_styles/golden_pulse/v1/background_video.mp4",
+          "bytes": 2156285,
+          "sha256": "166377a322d414cd0a93209ec32aca06706f0e749f0a0d50cd8ecab802bc5451"
+        },
+        "preview": {
+          "path": "lock_screen_styles/golden_pulse/v1/preview.jpg",
+          "bytes": 126632,
+          "sha256": "f45a4a77cc5f1f1f7a0dfa1660b308c61f99ce52df0d00406a40e21bee0fc7d9"
+        },
+        "preview_video": {
+          "path": "lock_screen_styles/golden_pulse/v1/preview_video.mp4",
+          "bytes": 849121,
+          "sha256": "2536df67fd246f5cdedb6eb988363a10b71a9b99a4fec5ab5f5bd0888cf113b6"
+        }
+      }
+    },
+    {
+      "id": "bronze_halo",
+      "name": "Bronze Halo",
+      "renderer": "dynamic",
+      "assets": {
+        "background_video": {
+          "path": "lock_screen_styles/bronze_halo/v1/background_video.mp4",
+          "bytes": 640372,
+          "sha256": "478d0a88d082b2069a416736297b7cff7176de703dd88e37b51e681bac1b18aa"
+        },
+        "preview": {
+          "path": "lock_screen_styles/bronze_halo/v1/preview.jpg",
+          "bytes": 86251,
+          "sha256": "a63d72c5ca27b059ae81b6c67c09b9301755756db9f6db595520ba0b68a6aad6"
+        },
+        "preview_video": {
+          "path": "lock_screen_styles/bronze_halo/v1/preview_video.mp4",
+          "bytes": 732855,
+          "sha256": "48c0a8a8050d979f3b9afd077c8e4d151ff3c805fdad210f6707cad817b14dff"
+        }
+      }
+    },
+    {
+      "id": "sunset_run",
+      "name": "Sunset Run",
+      "renderer": "dynamic",
+      "assets": {
+        "background_video": {
+          "path": "lock_screen_styles/sunset_run/v1/background_video.mp4",
+          "bytes": 1249029,
+          "sha256": "dcef15fd2d04dedca23d0d52973e486307eecf227437a9c88128b7ff6fe05f25"
+        },
+        "preview": {
+          "path": "lock_screen_styles/sunset_run/v1/preview.webp",
+          "bytes": 15606,
+          "sha256": "dcff711bfa736148bedd1d1bb95a6fe2e317d9eea566fd4524e7bc3cc29e2a37"
+        },
+        "preview_video": {
+          "path": "lock_screen_styles/sunset_run/v1/preview_video.mp4",
+          "bytes": 369728,
+          "sha256": "7387602b82cd526ec6d33b8c845f4104ec3886fbdd591d1d9c906fdc3d740355"
+        }
+      }
+    },
+    {
+      "id": "cosmic_rover",
+      "name": "Cosmic Rover",
+      "renderer": "dynamic",
+      "assets": {
+        "background_video": {
+          "path": "lock_screen_styles/cosmic_rover/v1/background_video.mp4",
+          "bytes": 3077763,
+          "sha256": "78816dd36d047b120c0bf01fe499fe22069e826ba9b30b202f0ac6b2661fa67b"
+        },
+        "preview": {
+          "path": "lock_screen_styles/cosmic_rover/v1/preview.webp",
+          "bytes": 16886,
+          "sha256": "de84c36c292c0c3df1398475b58eadddd999edb3712ad7425a465399681c013f"
+        },
+        "preview_video": {
+          "path": "lock_screen_styles/cosmic_rover/v1/preview_video.mp4",
+          "bytes": 947887,
+          "sha256": "08dc6d914889e4aab79390e70fc8498b0ce560bff429d1c21554c81cc2ff15bb"
+        }
+      }
+    },
+    {
+      "id": "cosmic_beat",
+      "name": "Cosmic Beat",
+      "renderer": "dynamic",
+      "assets": {
+        "background_video": {
+          "path": "lock_screen_styles/cosmic_beat/v1/background_video.mp4",
+          "bytes": 1111822,
+          "sha256": "ed67b0a74f81e68e8adfcd412a990111acea5dead26e9e1cf202fa45f4625ca1"
+        },
+        "preview": {
+          "path": "lock_screen_styles/cosmic_beat/v1/preview.jpg",
+          "bytes": 93033,
+          "sha256": "7ca176994bbe0b35620469542d2a166c438fc1ccb90d380d0e83487e670fd037"
+        },
+        "preview_video": {
+          "path": "lock_screen_styles/cosmic_beat/v1/preview_video.mp4",
+          "bytes": 909615,
+          "sha256": "39325dd0b81902edafa972e6335e0fad21a9a52a9d73d34f89c64180e83afacb"
+        }
+      }
+    },
+    {
+      "id": "muso_screen",
+      "name": "Muso Screen",
+      "renderer": "static",
+      "assets": {
+        "preview": {
+          "path": "lock_screen_styles/muso_screen/v1/preview.webp",
+          "bytes": 24872,
+          "sha256": "9cba9992e689db2058b97726c3b5049189bcb0cea3ca5654d696131c5b719d89"
+        }
+      }
+    },
+    {
+      "id": "white_vibe",
+      "name": "White Vibe",
+      "renderer": "dynamic",
+      "assets": {
+        "background_video": {
+          "path": "lock_screen_styles/white_vibe/v1/background_video.mp4",
+          "bytes": 3858369,
+          "sha256": "2faa6535ff2e270c20f23cb0774325feac51f1672296283ec9289f21c980aad8"
+        },
+        "preview": {
+          "path": "lock_screen_styles/white_vibe/v1/preview.jpg",
+          "bytes": 168445,
+          "sha256": "53f8b37c26b275de6b61f9dfee6854c302468521d813bb88de126f3ce3103464"
+        },
+        "preview_video": {
+          "path": "lock_screen_styles/white_vibe/v1/preview_video.mp4",
+          "bytes": 944441,
+          "sha256": "fdbe9ca1676abada28145c286826e5eb7b062e346c27a5859f2c4598e68d6bfb"
+        }
+      }
+    },
+    {
+      "id": "aurora_beam",
+      "name": "Aurora Beam",
+      "renderer": "dynamic",
+      "assets": {
+        "background_video": {
+          "path": "lock_screen_styles/aurora_beam/v1/background_video.mp4",
+          "bytes": 1690453,
+          "sha256": "d8843461d34206197741ec9c99f497c1ed5c0690ffe95618ce62516cd0e7ed89"
+        },
+        "preview": {
+          "path": "lock_screen_styles/aurora_beam/v1/preview.jpg",
+          "bytes": 74336,
+          "sha256": "14e51f9cc054b2cb40cc2333de924c1ba8b56c4ccb245fa29991af1a38b8179d"
+        },
+        "preview_video": {
+          "path": "lock_screen_styles/aurora_beam/v1/preview_video.mp4",
+          "bytes": 978408,
+          "sha256": "acba853ada69dc1704a3af9b10222673dec5686fed34d92956ca81ac2c5f1580"
+        }
+      }
+    },
+    {
+      "id": "time_tunnel",
+      "name": "Time Tunnel",
+      "renderer": "dynamic",
+      "assets": {
+        "background_video": {
+          "path": "lock_screen_styles/time_tunnel/v1/background_video.mp4",
+          "bytes": 1272501,
+          "sha256": "f0cee4e8d465a0a5b6e28005d7da882bcc391dd8636ef37c950c56fa75e143d7"
+        },
+        "preview": {
+          "path": "lock_screen_styles/time_tunnel/v1/preview.webp",
+          "bytes": 19320,
+          "sha256": "9ebda33731c69fa145fe634ee73521de133fbabfa0f29be35fab28f8be941545"
+        },
+        "preview_video": {
+          "path": "lock_screen_styles/time_tunnel/v1/preview_video.mp4",
+          "bytes": 993685,
+          "sha256": "409dbd6bb92b7526f63a29c524bafda17121511c19f06e627b12b10b81c9d368"
+        }
+      }
+    }
+  ]
+}
