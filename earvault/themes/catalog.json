@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 5,
+  "catalogVersion": 6,
   "items": [
     {
       "id": "midnight_sapphire",
@@ -75,6 +75,7 @@
     },
     {
       "id": "vibrant_splash",
+      "requires_rewarded_ad": true,
       "name": "Vibrant Splash",
       "kind": "style",
       "renderer": "static",
@@ -187,6 +188,7 @@
     },
     {
       "id": "rose_vinyl",
+      "requires_rewarded_ad": true,
       "name": "Rose Vinyl",
       "kind": "style",
       "renderer": "vinyl",
@@ -249,6 +251,7 @@
     },
     {
       "id": "petal_groove",
+      "requires_rewarded_ad": true,
       "name": "Petal Groove",
       "kind": "style",
       "renderer": "dynamic",
@@ -298,6 +301,7 @@
     },
     {
       "id": "forest_voice",
+      "requires_rewarded_ad": true,
       "name": "Forest Voice",
       "kind": "style",
       "renderer": "static",
@@ -347,6 +351,7 @@
     },
     {
       "id": "winter_cottage",
+      "requires_rewarded_ad": true,
       "name": "Winter Cottage",
       "kind": "style",
       "renderer": "dynamic",
@@ -446,6 +451,7 @@
     },
     {
       "id": "from_saturn",
+      "requires_rewarded_ad": true,
       "name": "From Saturn",
       "kind": "style",
       "renderer": "vinyl",
@@ -508,6 +514,7 @@
     },
     {
       "id": "coral_sky",
+      "requires_rewarded_ad": true,
       "name": "Coral Sky",
       "kind": "style",
       "renderer": "round",
@@ -570,6 +577,7 @@
     },
     {
       "id": "aqua_grid",
+      "requires_rewarded_ad": true,
       "name": "Aqua Grid",
       "kind": "style",
       "renderer": "round",
@@ -777,6 +785,7 @@
     },
     {
       "id": "cityscape",
+      "requires_rewarded_ad": true,
       "name": "Cityscape",
       "kind": "style",
       "renderer": "round",
@@ -834,6 +843,7 @@
     },
     {
       "id": "lavender_field",
+      "requires_rewarded_ad": true,
       "name": "Lavender Field",
       "kind": "style",
       "renderer": "static",
@@ -941,6 +951,7 @@
     },
     {
       "id": "embrace_music",
+      "requires_rewarded_ad": true,
       "name": "Embrace Music",
       "kind": "style",
       "renderer": "round",
@@ -998,6 +1009,7 @@
     },
     {
       "id": "dreamy_guitar",
+      "requires_rewarded_ad": true,
       "name": "Dreamy Guitar",
       "kind": "style",
       "renderer": "static",
@@ -1047,6 +1059,7 @@
     },
     {
       "id": "lunar_vinyl",
+      "requires_rewarded_ad": true,
       "name": "Lunar Vinyl",
       "kind": "style",
       "renderer": "dynamic",
@@ -1209,6 +1222,7 @@
     },
     {
       "id": "music_planet",
+      "requires_rewarded_ad": true,
       "name": "Music Planet",
       "kind": "style",
       "renderer": "vinyl",
@@ -1271,6 +1285,7 @@
     },
     {
       "id": "starlight_city",
+      "requires_rewarded_ad": true,
       "name": "Starlight City",
       "kind": "style",
       "renderer": "round",
@@ -1549,6 +1564,7 @@
     },
     {
       "id": "trick_or_treat",
+      "requires_rewarded_ad": true,
       "name": "Trick or Treat",
       "kind": "style",
       "renderer": "round",
@@ -1606,6 +1622,7 @@
     },
     {
       "id": "pumpkin_patch",
+      "requires_rewarded_ad": true,
       "name": "Pumpkin Patch",
       "kind": "style",
       "renderer": "static",
@@ -1655,6 +1672,7 @@
     },
     {
       "id": "pumpkin_princess",
+      "requires_rewarded_ad": true,
       "name": "Pumpkin Princess",
       "kind": "style",
       "renderer": "static",
@@ -1704,6 +1722,7 @@
     },
     {
       "id": "midnight_mischief",
+      "requires_rewarded_ad": true,
       "name": "Midnight Mischief",
       "kind": "style",
       "renderer": "round",
