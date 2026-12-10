@@ -25,6 +25,7 @@
     },
     {
       "id": "blue_flash",
+      "requires_rewarded_ad": true,
       "name": "Blue Flash",
       "renderer": "dynamic",
       "assets": {
@@ -47,6 +48,7 @@
     },
     {
       "id": "golden_pulse",
+      "requires_rewarded_ad": true,
       "name": "Golden Pulse",
       "renderer": "dynamic",
       "assets": {
@@ -69,6 +71,7 @@
     },
     {
       "id": "bronze_halo",
+      "requires_rewarded_ad": true,
       "name": "Bronze Halo",
       "renderer": "dynamic",
       "assets": {
@@ -91,6 +94,7 @@
     },
     {
       "id": "sunset_run",
+      "requires_rewarded_ad": true,
       "name": "Sunset Run",
       "renderer": "dynamic",
       "assets": {
@@ -113,6 +117,7 @@
     },
     {
       "id": "cosmic_rover",
+      "requires_rewarded_ad": true,
       "name": "Cosmic Rover",
       "renderer": "dynamic",
       "assets": {
@@ -135,6 +140,7 @@
     },
     {
       "id": "cosmic_beat",
+      "requires_rewarded_ad": true,
       "name": "Cosmic Beat",
       "renderer": "dynamic",
       "assets": {
@@ -157,6 +163,7 @@
     },
     {
       "id": "muso_screen",
+      "requires_rewarded_ad": true,
       "name": "Muso Screen",
       "renderer": "static",
       "assets": {
@@ -169,6 +176,7 @@
     },
     {
       "id": "white_vibe",
+      "requires_rewarded_ad": true,
       "name": "White Vibe",
       "renderer": "dynamic",
       "assets": {
@@ -191,6 +199,7 @@
     },
     {
       "id": "aurora_beam",
+      "requires_rewarded_ad": true,
       "name": "Aurora Beam",
       "renderer": "dynamic",
       "assets": {
@@ -213,6 +222,7 @@
     },
     {
       "id": "time_tunnel",
+      "requires_rewarded_ad": true,
       "name": "Time Tunnel",
       "renderer": "dynamic",
       "assets": {
