@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 6,
+  "catalogVersion": 7,
   "items": [
     {
       "id": "midnight_sapphire",
-      "requires_rewarded_ad": true,
+      "requires_rewarded_ad": false,
       "name": "Midnight Sapphire",
       "kind": "style",
       "renderer": "vinyl",
