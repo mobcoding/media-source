@@ -2,6 +2,29 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "bronze_halo",
+      "requires_rewarded_ad": false,
+      "name": "Bronze Halo",
+      "renderer": "dynamic",
+      "assets": {
+        "background_video": {
+          "path": "lock_screen_styles/bronze_halo/v1/background_video.mp4",
+          "bytes": 640372,
+          "sha256": "478d0a88d082b2069a416736297b7cff7176de703dd88e37b51e681bac1b18aa"
+        },
+        "preview": {
+          "path": "lock_screen_styles/bronze_halo/v1/preview.jpg",
+          "bytes": 86251,
+          "sha256": "a63d72c5ca27b059ae81b6c67c09b9301755756db9f6db595520ba0b68a6aad6"
+        },
+        "preview_video": {
+          "path": "lock_screen_styles/bronze_halo/v1/preview_video.mp4",
+          "bytes": 732855,
+          "sha256": "48c0a8a8050d979f3b9afd077c8e4d151ff3c805fdad210f6707cad817b14dff"
+        }
+      }
+    },
+    {
       "id": "line_flash",
       "name": "Line Flash",
       "renderer": "dynamic",
@@ -21,7 +44,8 @@
           "bytes": 910519,
           "sha256": "3e737b4876004bb7d975461d0b2ece708b9253fdb4bc1a2ff0ef31e107ea957d"
         }
-      }
+      },
+      "requires_rewarded_ad": true
     },
     {
       "id": "blue_flash",
@@ -66,29 +90,6 @@
           "path": "lock_screen_styles/golden_pulse/v1/preview_video.mp4",
           "bytes": 849121,
           "sha256": "2536df67fd246f5cdedb6eb988363a10b71a9b99a4fec5ab5f5bd0888cf113b6"
-        }
-      }
-    },
-    {
-      "id": "bronze_halo",
-      "requires_rewarded_ad": true,
-      "name": "Bronze Halo",
-      "renderer": "dynamic",
-      "assets": {
-        "background_video": {
-          "path": "lock_screen_styles/bronze_halo/v1/background_video.mp4",
-          "bytes": 640372,
-          "sha256": "478d0a88d082b2069a416736297b7cff7176de703dd88e37b51e681bac1b18aa"
-        },
-        "preview": {
-          "path": "lock_screen_styles/bronze_halo/v1/preview.jpg",
-          "bytes": 86251,
-          "sha256": "a63d72c5ca27b059ae81b6c67c09b9301755756db9f6db595520ba0b68a6aad6"
-        },
-        "preview_video": {
-          "path": "lock_screen_styles/bronze_halo/v1/preview_video.mp4",
-          "bytes": 732855,
-          "sha256": "48c0a8a8050d979f3b9afd077c8e4d151ff3c805fdad210f6707cad817b14dff"
         }
       }
     },
