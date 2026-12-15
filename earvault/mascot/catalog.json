@@ -174,6 +174,7 @@
       "preview": "mascot/cat-cover.webp",
       "archive": "mascot/cat.zip",
       "sha256": "101bc2620c65070ceb43e3d4565c70c5a1e0e07c1deacae72d7d82c0b9804bff",
+      "liteSha256": "ad6f1972413f710d6aa571bc1b6f4d5f91699853535b1b9cd6edc2356a05b5e8",
       "categoryId": "animal"
     },
     {
@@ -193,6 +194,7 @@
       "archive": "mascot/robot.zip",
       "preview": "mascot/robot-cover.webp",
       "sha256": "6a22ae4131f8f123e6ddd8a31ed6e31a050cc7b33515b26701739f9de9eb3a2b",
+      "liteSha256": "3acce2de0c9fd13c4501062b02e7a86b314db1e4cfd66464d28fcaba298bb1ac",
       "categoryId": "tech"
     },
     {
@@ -204,6 +206,7 @@
       "preview": "mascot/dewey-cover.webp",
       "archive": "mascot/dewey.zip",
       "sha256": "f5a68ace56d6e1c1e0689133382212d74e742d7f82c587b6727be5441706490d",
+      "liteSha256": "2a8030c1a1ccaef71850edf32689035cc044843cb830449d75e9058de57a146a",
       "categoryId": "tech"
     },
     {
@@ -215,6 +218,7 @@
       "preview": "mascot/fireball-cover.webp",
       "archive": "mascot/fireball.zip",
       "sha256": "06039936c1fd05f92a2baca034e6cf17679da1c5e99d54803f3a86079209d9a8",
+      "liteSha256": "2bfa858426019db6846265abf56e729d0e5ea1af2fae15d7115c9b54d9c4ec1d",
       "categoryId": "tech"
     },
     {
@@ -226,6 +230,7 @@
       "preview": "mascot/hoots-cover.webp",
       "archive": "mascot/hoots.zip",
       "sha256": "9003ee8a47d5b465aff5ce7404eb7530edb1960de07eed8419f87c838220c6ec",
+      "liteSha256": "958e901a2dbcc0ba0fca4db14110dcba1f9c014b642f08f09e21be8846f3e999",
       "categoryId": "tech"
     },
     {
@@ -237,6 +242,7 @@
       "preview": "mascot/rocky-cover.webp",
       "archive": "mascot/rocky.zip",
       "sha256": "7b655c9e81b9cb618fb46d33f883a10292122faa87e3daba605c1087e6eacdac",
+      "liteSha256": "5ae2798764470e63a3712915944b5737e2061a9d449f891254908832bfcb38e5",
       "categoryId": "tech"
     },
     {
@@ -248,6 +254,7 @@
       "preview": "mascot/seedy-cover.webp",
       "archive": "mascot/seedy.zip",
       "sha256": "bf48bf906d93dd19b750482e0af7a1e4cf21933c348ab8d0b0bd8e08c2bc741a",
+      "liteSha256": "a3684a36cae2cf63b0e701ab1d7ab5e571b6a3ef0b097d79196bcf91aa8aa5b9",
       "categoryId": "tech"
     },
     {
@@ -259,6 +266,7 @@
       "preview": "mascot/stacky-cover.webp",
       "archive": "mascot/stacky.zip",
       "sha256": "85ee902b2d51cab3cd081c674875105921b47852420c3572346f12657bb09e08",
+      "liteSha256": "d0a9859ab6696bda3a6b1062c5685500d19ed99cd8aaa248dfa86a7e221c79c3",
       "categoryId": "tech"
     },
     {
@@ -271,6 +279,7 @@
       "preview": "mascot/bsod-cover.webp",
       "archive": "mascot/bsod.zip",
       "sha256": "aa808a5948beee48a1e8810e4d70838caed60b6623bb11aa7555e9f31a9851d5",
+      "liteSha256": "6ac1ad905f141548e8c8437f97572f10cb8aa41c25d34dd3ee68f56968b3cb77",
       "categoryId": "tech"
     },
     {
@@ -283,6 +292,7 @@
       "preview": "mascot/null_signal-cover.webp",
       "archive": "mascot/null_signal.zip",
       "sha256": "4d0a46ed88816ea4b198e124ef78253abf927b71e883982b83f812b34cc27419",
+      "liteSha256": "dc3f65a284ea167f2114097f862b9c23802865c39cbe68f4b11736ea51322169",
       "categoryId": "tech"
     },
     {
@@ -302,6 +312,7 @@
       "archive": "mascot/fox.zip",
       "preview": "mascot/fox-cover.webp",
       "sha256": "e8cb469e5a473b4e7c1c20881765ebb36507951efbcaeaed786e5503da2faa46",
+      "liteSha256": "0111b2331f5be9430a18e151b24b6d3fd3f4ab7e26bdb207e0254b9093733746",
       "categoryId": "animal"
     },
     {
@@ -321,6 +332,7 @@
       "archive": "mascot/penguin.zip",
       "preview": "mascot/penguin-cover.webp",
       "sha256": "4dc4f8abd27ce1a33e1472923ce5da74867a2f25b9eb97894bc14b570e9796b0",
+      "liteSha256": "4c17249a133d65db11561bc0a0b8b1e78292fc998eac4591f8b8659659647b4f",
       "categoryId": "animal"
     },
     {
@@ -340,6 +352,7 @@
       "archive": "mascot/frog.zip",
       "preview": "mascot/frog-cover.webp",
       "sha256": "f9262f09677decc41b846f15a4ed489c60a901f8688ed1feda6aeaebd2b82c69",
+      "liteSha256": "6fbbcfe0a486a03f67d4392f8ecfaefef85f4a0af043fcb252d88dfcd4a8348b",
       "categoryId": "animal"
     },
     {
@@ -359,6 +372,7 @@
       "archive": "mascot/owl.zip",
       "preview": "mascot/owl-cover.webp",
       "sha256": "a8b27f53ccf7e24a701623c7ec85b29c6ab57bb202f86441bec24e205a7edfe8",
+      "liteSha256": "fa2d9ef39eb7bbe862f63a44535d255bb2805ac43df7f9269a66867866f3796c",
       "categoryId": "animal"
     },
     {
@@ -379,6 +393,7 @@
       "preview": "mascot/axolotl-cover.webp",
       "requires_rewarded_ad": true,
       "sha256": "34ada66e15e6403cb172d4a71ad4e6136b85abd39b725c6fbdfad98b8a875b18",
+      "liteSha256": "b3d9ed001113ef187e6c6c0e18f54f97bca23adf5000c70f2663f712c7cdeca4",
       "categoryId": "animal"
     },
     {
@@ -399,6 +414,7 @@
       "archive": "mascot/whale.zip",
       "preview": "mascot/whale-cover.webp",
       "sha256": "ac9d9a53f4a87d32edca4a6c97ca8b49daff3115ece4b15da75c380760910463",
+      "liteSha256": "6f92e6eaa4303bc834e497e546c635fd8ef1baf851bde44c49247a6df5632257",
       "categoryId": "animal"
     },
     {
@@ -418,6 +434,7 @@
       "archive": "mascot/hedgehog.zip",
       "preview": "mascot/hedgehog-cover.webp",
       "sha256": "626e1a3095e4ede428d1c6a5ede816abb52d53f1192587736ed53b47542a1b54",
+      "liteSha256": "08aaaac7418735db9d2e2e34a2a98e06233d3b810ee3a6d2512fe9560204174b",
       "categoryId": "animal"
     },
     {
@@ -437,6 +454,7 @@
       "archive": "mascot/jellyfish.zip",
       "preview": "mascot/jellyfish-cover.webp",
       "sha256": "e2f406b217baf8aed63a0eac18ddb9a46f79280297be1c8b542c03e24f36e57f",
+      "liteSha256": "fd2fafa73113c3d291b6b7b8fb03c9ca21b99afb2e46a1c035d3194401a415df",
       "categoryId": "animal"
     },
     {
@@ -457,6 +475,7 @@
       "preview": "mascot/moth-cover.webp",
       "requires_rewarded_ad": true,
       "sha256": "37a8a82d830b42d2fa8ad580f1230e34b61c00f76978209c20f729ac2706a597",
+      "liteSha256": "2addfd332d5c62378d197cb8635e5d1a50dc4f2c6bb0166f7927bc3eb7f23646",
       "categoryId": "animal"
     },
     {
@@ -476,6 +495,7 @@
       "archive": "mascot/sea_turtle.zip",
       "preview": "mascot/sea_turtle-cover.webp",
       "sha256": "4f619bdf989a6899e02e57acd49f84c7301472be945cf678be6c4ac99c461f10",
+      "liteSha256": "933b5c07a16194b44cad704d8927e3af433bd85d72d3bab7480b8caa83fd812a",
       "categoryId": "animal"
     },
     {
@@ -495,6 +515,7 @@
       "archive": "mascot/beat_cactus.zip",
       "preview": "mascot/beat_cactus-cover.webp",
       "sha256": "02cb9262d75b8c0a094423f5336db8903768a2987fdc6ab8afe32e1e9be27c02",
+      "liteSha256": "8ae43c3b7ce45efdb8aa4e99631ec9a3ba1e4da47f6c27a54ed73e5674f406c4",
       "categoryId": "plant"
     },
     {
@@ -514,6 +535,7 @@
       "archive": "mascot/lily_bells.zip",
       "preview": "mascot/lily_bells-cover.webp",
       "sha256": "5d6e756e3596590ddedb77a2ed4517fcd5a61be9fbb47d1b2349aad15397df15",
+      "liteSha256": "a5de79898dffe14670826f3087eec2f438a86cf2d6d22c61979dd879ca416d31",
       "categoryId": "plant"
     },
     {
@@ -533,6 +555,7 @@
       "archive": "mascot/sunny_sunflower.zip",
       "preview": "mascot/sunny_sunflower-cover.webp",
       "sha256": "660b779ba31254e6945abf0a547569879928970bbdb49b03129f995a9fe56992",
+      "liteSha256": "75398ff21b2791d1c4f1a54e115ff61ba8036634da44e0afbf6b3c5ba89d1fd0",
       "categoryId": "plant"
     },
     {
@@ -552,6 +575,7 @@
       "archive": "mascot/lily_boat.zip",
       "preview": "mascot/lily_boat-cover.webp",
       "sha256": "d6f4edcc46b5f13418a99df4321588b62e71bd144014e00e096b56ffc37f94a3",
+      "liteSha256": "2b750c037be787969e722feca3181ff62277b7c96d9864244d5a157783c37d6f",
       "categoryId": "plant"
     },
     {
@@ -571,6 +595,7 @@
       "archive": "mascot/shy_mimosa.zip",
       "preview": "mascot/shy_mimosa-cover.webp",
       "sha256": "631368f1f61ec02d99cc21cfc26d60a2b382e49b54482e7a6178835e3cbefb4c",
+      "liteSha256": "1fd7aa0e44264cfc9e277251b20092d55a1ebaf2e0e2deeb25af21c949884e17",
       "categoryId": "plant"
     },
     {
@@ -591,6 +616,7 @@
       "preview": "mascot/snap_drummer-cover.webp",
       "requires_rewarded_ad": true,
       "sha256": "5409c4ac99f5168027ad185b15b4b4aa88bbba7ecc3d122f402fdd6604ddb063",
+      "liteSha256": "d9d9763bfef68d0825d8b6e9f472c4c3a3f4a8c31e520d273f32bbf53ac0f361",
       "categoryId": "plant"
     },
     {
@@ -611,6 +637,7 @@
       "archive": "mascot/dandelion_pilot.zip",
       "preview": "mascot/dandelion_pilot-cover.webp",
       "sha256": "34fcb03052096a873d72b456891b20f66122043cb6f2e7aebb5150da7f1a0cb6",
+      "liteSha256": "ad20aaa8a4322d9dac40e626ac6b748a066b8005b6e3e8d095d03e5c98ec720b",
       "categoryId": "plant"
     },
     {
@@ -631,6 +658,7 @@
       "preview": "mascot/ginkgo_fan-cover.webp",
       "requires_rewarded_ad": true,
       "sha256": "d13338cc7ca682a1658d11ce1b5458e76351e5f37a34ac222d9992af054a82c1",
+      "liteSha256": "9cb1880e9aea59ddb52b72548caf4eb18c1d116c769e0739cf5ff15385a735b3",
       "categoryId": "plant"
     },
     {
@@ -650,6 +678,7 @@
       "archive": "mascot/bamboo_actor.zip",
       "preview": "mascot/bamboo_actor-cover.webp",
       "sha256": "4134e4e2f2c924ac940f8fc1802fba07c2433913f9a3e3c9b04a2449d3fb3919",
+      "liteSha256": "c475a1defaeb3e71876d41dab9dbd13836c28cd0b0f3fb68a91604223d7c1164",
       "categoryId": "plant"
     },
     {
@@ -669,6 +698,7 @@
       "archive": "mascot/strawberry_waltz.zip",
       "preview": "mascot/strawberry_waltz-cover.webp",
       "sha256": "3c4a61e035979ebb1957c3349844011bd7efb520ee458d7d55075366444ca128",
+      "liteSha256": "adf0a82990a182713c6c6b0f0b9744c59a001cf161e426296976b72e1dcd43b4",
       "categoryId": "plant"
     },
     {
@@ -688,7 +718,8 @@
       "categoryId": "instrument",
       "archive": "mascot/accordion.zip",
       "preview": "mascot/accordion-cover.webp",
-      "sha256": "b708c1ad4ee399b9b0e3eededcc4e7f154ed261a799dd87adc57fe182ea1ffb8"
+      "sha256": "b708c1ad4ee399b9b0e3eededcc4e7f154ed261a799dd87adc57fe182ea1ffb8",
+      "liteSha256": "5bbb9c0572cdc042fba355370c99127d6c2a446f28a6aa52ba7ccf6c64ffaa14"
     },
     {
       "id": "drum_kit",
@@ -708,7 +739,8 @@
       "archive": "mascot/drum_kit.zip",
       "preview": "mascot/drum_kit-cover.webp",
       "requires_rewarded_ad": true,
-      "sha256": "3443205b874d3bb258feb7e8e3648dc7cf2a087607eedd710ba800ef5a2fe0df"
+      "sha256": "3443205b874d3bb258feb7e8e3648dc7cf2a087607eedd710ba800ef5a2fe0df",
+      "liteSha256": "7ef16b0944289196b2ceec1eb99a1fbd2f6ef0981ded7f55d7d023a302f13138"
     },
     {
       "id": "french_horn",
@@ -727,7 +759,8 @@
       "categoryId": "instrument",
       "archive": "mascot/french_horn.zip",
       "preview": "mascot/french_horn-cover.webp",
-      "sha256": "bd5146f20ae164e51ad94e1e45cd3ff0be1a18dd3f62e49635cf1f2a28484045"
+      "sha256": "bd5146f20ae164e51ad94e1e45cd3ff0be1a18dd3f62e49635cf1f2a28484045",
+      "liteSha256": "7784afb4886ad3820360e95eeafa36da282826703fe6cef539e800e777d53cdc"
     },
     {
       "id": "xylophone",
@@ -746,7 +779,8 @@
       "categoryId": "instrument",
       "archive": "mascot/xylophone.zip",
       "preview": "mascot/xylophone-cover.webp",
-      "sha256": "2d13a27a3eb3dfa891ec714aca1f5455a6ddb4004d656056fa11dceec32d2098"
+      "sha256": "2d13a27a3eb3dfa891ec714aca1f5455a6ddb4004d656056fa11dceec32d2098",
+      "liteSha256": "dba85be3af1e49419df14917405c09e5e348f47a85bb75d1096b3f51fce2eab4"
     },
     {
       "id": "grand_piano",
@@ -766,7 +800,8 @@
       "categoryId": "instrument",
       "archive": "mascot/grand_piano.zip",
       "preview": "mascot/grand_piano-cover.webp",
-      "sha256": "132ea661d9cd3466b4e487f18a8172faacce398e7761f7b0e09287b5d7f5f05c"
+      "sha256": "132ea661d9cd3466b4e487f18a8172faacce398e7761f7b0e09287b5d7f5f05c",
+      "liteSha256": "7cc3e431f04e6c43b7b9af0cf75bacdb74a6375735fdc41b7c8e516f91f37768"
     },
     {
       "id": "vinyl_player",
@@ -785,7 +820,8 @@
       "categoryId": "retro_audio",
       "archive": "mascot/vinyl_player.zip",
       "preview": "mascot/vinyl_player-cover.webp",
-      "sha256": "c0ce71d5e3dfd86b62ce139d2feed1f3ce17cb99d9f09ee0cae0332113e1698e"
+      "sha256": "c0ce71d5e3dfd86b62ce139d2feed1f3ce17cb99d9f09ee0cae0332113e1698e",
+      "liteSha256": "aeae85f8c98633a84f232e67c5cc295b1b024afb95fcc4042ca4cf0dda5161df"
     },
     {
       "id": "cassette_player",
@@ -804,7 +840,8 @@
       "categoryId": "retro_audio",
       "archive": "mascot/cassette_player.zip",
       "preview": "mascot/cassette_player-cover.webp",
-      "sha256": "5724c314aab5c8f5d3cc9785c56240b971afd8662c2a5f0046d663ed701381fe"
+      "sha256": "5724c314aab5c8f5d3cc9785c56240b971afd8662c2a5f0046d663ed701381fe",
+      "liteSha256": "b1d4148d4af5e86ae222da84708b4bc98426596445cc09239274d60d72394f24"
     },
     {
       "id": "dial_radio",
@@ -823,7 +860,8 @@
       "categoryId": "retro_audio",
       "archive": "mascot/dial_radio.zip",
       "preview": "mascot/dial_radio-cover.webp",
-      "sha256": "bb3437c92f069ebfa55d0b6ca319cc900a20a480a22bf24d44e88de8a0db651c"
+      "sha256": "bb3437c92f069ebfa55d0b6ca319cc900a20a480a22bf24d44e88de8a0db651c",
+      "liteSha256": "d58eb46c07ed0528ca1f8969fa12ef477ea12b22a65ea3f8fe81244177924b3d"
     },
     {
       "id": "crank_music_box",
@@ -843,7 +881,8 @@
       "categoryId": "retro_audio",
       "archive": "mascot/crank_music_box.zip",
       "preview": "mascot/crank_music_box-cover.webp",
-      "sha256": "04cc095d8f76bdd56b309e18f184a4770621e1577df2a57c67b7381e740edb59"
+      "sha256": "04cc095d8f76bdd56b309e18f184a4770621e1577df2a57c67b7381e740edb59",
+      "liteSha256": "8d7b853627f2d7540d2b283e1b1df2c231eafd52434dc5ad8cc65b9f8e77b014"
     },
     {
       "id": "jukebox",
@@ -863,7 +902,8 @@
       "archive": "mascot/jukebox.zip",
       "preview": "mascot/jukebox-cover.webp",
       "requires_rewarded_ad": true,
-      "sha256": "6a6651fe03f598e8b3014e64a2faea86d18e0fca247910caa7e2b7304224f169"
+      "sha256": "6a6651fe03f598e8b3014e64a2faea86d18e0fca247910caa7e2b7304224f169",
+      "liteSha256": "d88a51081e1632ac2412f4471d6ce59a50c56d3c14eb1bb2b604126b46beee0a"
     },
     {
       "id": "spotlight_pal",
@@ -882,7 +922,8 @@
       "categoryId": "stage_companions",
       "archive": "mascot/spotlight_pal.zip",
       "preview": "mascot/spotlight_pal-cover.webp",
-      "sha256": "0b49a141cd1f71f9b817241da68f4e4efc2af9447da3e3860ef2401d48bbaf20"
+      "sha256": "0b49a141cd1f71f9b817241da68f4e4efc2af9447da3e3860ef2401d48bbaf20",
+      "liteSha256": "fae94aeed5cce7348affad37753016d1beec25bbab40ea229835ac468e37b390"
     },
     {
       "id": "disco_dancer",
@@ -902,7 +943,8 @@
       "archive": "mascot/disco_dancer.zip",
       "preview": "mascot/disco_dancer-cover.webp",
       "requires_rewarded_ad": true,
-      "sha256": "d8b749a7205de038af06f6260065e7fa31936ff612add1233577495bc661f808"
+      "sha256": "d8b749a7205de038af06f6260065e7fa31936ff612add1233577495bc661f808",
+      "liteSha256": "1a3d2397b8931cec34eb8030b0ea51483beccf0dcbdcc56265d1cc2cad0efc44"
     },
     {
       "id": "mic_soloist",
@@ -921,7 +963,8 @@
       "categoryId": "stage_companions",
       "archive": "mascot/mic_soloist.zip",
       "preview": "mascot/mic_soloist-cover.webp",
-      "sha256": "c682c194ba33485a4d4b250945b8bb9a2300bc7e4ff8191b3ba24812957ad241"
+      "sha256": "c682c194ba33485a4d4b250945b8bb9a2300bc7e4ff8191b3ba24812957ad241",
+      "liteSha256": "783f79bbfd94cdcfa603481c81c38c13ec24eecf3ca9f443ad5a5bc3bff4239f"
     },
     {
       "id": "velvet_curtain",
@@ -940,7 +983,8 @@
       "categoryId": "stage_companions",
       "archive": "mascot/velvet_curtain.zip",
       "preview": "mascot/velvet_curtain-cover.webp",
-      "sha256": "d974a63d03018d99cbe5cffd2da842efae0fbe6822d8bdfd46d5ecb1ca0be2f1"
+      "sha256": "d974a63d03018d99cbe5cffd2da842efae0fbe6822d8bdfd46d5ecb1ca0be2f1",
+      "liteSha256": "a385d0cf6ee2a8674648c0a485a5e070cdd0da2def1665b36765550233c81548"
     },
     {
       "id": "little_conductor",
@@ -959,7 +1003,8 @@
       "categoryId": "stage_companions",
       "archive": "mascot/little_conductor.zip",
       "preview": "mascot/little_conductor-cover.webp",
-      "sha256": "8322ef107ef1da45f900baf2111dea3c72102c445862dc00487ff03b896185a3"
+      "sha256": "8322ef107ef1da45f900baf2111dea3c72102c445862dc00487ff03b896185a3",
+      "liteSha256": "ea3c95a0c236a2948b5a3bc8268a2764e41f3aa9e8950eedd5b4cf7ec1f14a6e"
     },
     {
       "id": "echo_twins",
@@ -978,7 +1023,8 @@
       "categoryId": "sound_sprites",
       "archive": "mascot/echo_twins.zip",
       "preview": "mascot/echo_twins-cover.webp",
-      "sha256": "8f000b434248fff36bd2684bd9b752451b29549a45e4c80f730502f501cab5ff"
+      "sha256": "8f000b434248fff36bd2684bd9b752451b29549a45e4c80f730502f501cab5ff",
+      "liteSha256": "3617ee9aaf8bbcf2915b559732c1882365e2b0b25132d61b18b283a2a5011ada"
     },
     {
       "id": "bass_gummy",
@@ -997,7 +1043,8 @@
       "categoryId": "sound_sprites",
       "archive": "mascot/bass_gummy.zip",
       "preview": "mascot/bass_gummy-cover.webp",
-      "sha256": "7edaaa12d609493c9728cb6fe84967a2a1472c4ab2d68603f3b14799e24db26d"
+      "sha256": "7edaaa12d609493c9728cb6fe84967a2a1472c4ab2d68603f3b14799e24db26d",
+      "liteSha256": "f452b832076b74066f159e7cb342579de8e14fc61455402f0369d4646e34d287"
     },
     {
       "id": "chord_trio",
@@ -1017,7 +1064,8 @@
       "archive": "mascot/chord_trio.zip",
       "preview": "mascot/chord_trio-cover.webp",
       "requires_rewarded_ad": true,
-      "sha256": "5503c393988b5f4ed83647fac22792212533665a41707827ef70f28c6504aa28"
+      "sha256": "5503c393988b5f4ed83647fac22792212533665a41707827ef70f28c6504aa28",
+      "liteSha256": "e5dc183082c5d6242f69f81b9c9f65766e832c9c95d9b79594d772d35a5974f3"
     },
     {
       "id": "gliss_ribbon",
@@ -1036,7 +1084,8 @@
       "categoryId": "sound_sprites",
       "archive": "mascot/gliss_ribbon.zip",
       "preview": "mascot/gliss_ribbon-cover.webp",
-      "sha256": "b842c865036096e0c6813dde3d3b412601d584e625556c2dc9d5eda8ff2ad0d1"
+      "sha256": "b842c865036096e0c6813dde3d3b412601d584e625556c2dc9d5eda8ff2ad0d1",
+      "liteSha256": "ba121906dd259958b764b6b64e8a291c2b61befc9ad7bdd5b50b8f7d6897e295"
     },
     {
       "id": "rest_bug",
@@ -1055,7 +1104,8 @@
       "categoryId": "sound_sprites",
       "archive": "mascot/rest_bug.zip",
       "preview": "mascot/rest_bug-cover.webp",
-      "sha256": "5938bd86a35a500b23ed47cef952d93cfa49ef73c853cee33ad043ba77e48c34"
+      "sha256": "5938bd86a35a500b23ed47cef952d93cfa49ef73c853cee33ad043ba77e48c34",
+      "liteSha256": "9b97d4f1b80ccf660680895bd275df1c994024eff50503b24e0e3c9dcc75e233"
     },
     {
       "id": "harbor_keeper",
@@ -1074,7 +1124,8 @@
       "categoryId": "tide_friends",
       "archive": "mascot/harbor_keeper.zip",
       "preview": "mascot/harbor_keeper-cover.webp",
-      "sha256": "82630f63bdb21d7afef63330610dfcabc6a711cb5a98d5b5057770cad0b2cbfa"
+      "sha256": "82630f63bdb21d7afef63330610dfcabc6a711cb5a98d5b5057770cad0b2cbfa",
+      "liteSha256": "7e5abc65b7d34893024288a7b570f9f5fbb289bdc9e05f8d5650ec3e857385db"
     },
     {
       "id": "jelly_parasol",
@@ -1094,7 +1145,8 @@
       "archive": "mascot/jelly_parasol.zip",
       "preview": "mascot/jelly_parasol-cover.webp",
       "requires_rewarded_ad": true,
-      "sha256": "8df4d527bac68742f40351870cf4500a7af46d7924dfce9985746d1384db1f49"
+      "sha256": "8df4d527bac68742f40351870cf4500a7af46d7924dfce9985746d1384db1f49",
+      "liteSha256": "c4de7044edf92f43abc0c23aa6baafbfa0e28575b2b3088bea538b2ebfbc91be"
     },
     {
       "id": "shell_courier",
@@ -1113,7 +1165,8 @@
       "categoryId": "tide_friends",
       "archive": "mascot/shell_courier.zip",
       "preview": "mascot/shell_courier-cover.webp",
-      "sha256": "84cd68bc236584cd451c5f16d136ce26bf6b6830b28898bb08893683339dc11c"
+      "sha256": "84cd68bc236584cd451c5f16d136ce26bf6b6830b28898bb08893683339dc11c",
+      "liteSha256": "c2c8772f5c0c5cc9d7fdcd20b7617c47ec4148e92d0223b61d52c016146219e7"
     },
     {
       "id": "orca_idol",
@@ -1132,7 +1185,8 @@
       "categoryId": "whale_girls",
       "archive": "mascot/orca_idol.zip",
       "preview": "mascot/orca_idol-cover.webp",
-      "sha256": "c755e7b8cf24acfc26796436809d3a9b66b4fdcdf63e071de93f0ed3ac7d8932"
+      "sha256": "c755e7b8cf24acfc26796436809d3a9b66b4fdcdf63e071de93f0ed3ac7d8932",
+      "liteSha256": "b6b4ad6e2cc1af82e850a93025c86c0cbc5bea6bcf5fef5c323f0f3b9350ee24"
     },
     {
       "id": "moon_beluga",
@@ -1151,7 +1205,8 @@
       "categoryId": "whale_girls",
       "archive": "mascot/moon_beluga.zip",
       "preview": "mascot/moon_beluga-cover.webp",
-      "sha256": "610bf9157424d06a0116e1e6ffd2aacac12249cc0743d53bb03e38a63b2b21a1"
+      "sha256": "610bf9157424d06a0116e1e6ffd2aacac12249cc0743d53bb03e38a63b2b21a1",
+      "liteSha256": "5bce81fe49f73fc3f28d2b5779fa69a2af8f3cfeb2331ee4d29a79539e1ef184"
     },
     {
       "id": "star_humpback",
@@ -1171,7 +1226,8 @@
       "archive": "mascot/star_humpback.zip",
       "preview": "mascot/star_humpback-cover.webp",
       "requires_rewarded_ad": true,
-      "sha256": "a094dcb57e6609147aaf29d1606dad6c20e7310ded4e33292fd7ba00e0208fc1"
+      "sha256": "a094dcb57e6609147aaf29d1606dad6c20e7310ded4e33292fd7ba00e0208fc1",
+      "liteSha256": "00e58b8e00fc61c6343dc2ca4feff8af78d20beac02f014e2b0faac43c2dde43"
     },
     {
       "id": "neon_blue_whale",
@@ -1191,7 +1247,8 @@
       "archive": "mascot/neon_blue_whale.zip",
       "preview": "mascot/neon_blue_whale-cover.webp",
       "requires_rewarded_ad": true,
-      "sha256": "f5e7a5457ef331b8c942145a459dd417086721e61540c6c8da8f857e0172a8ce"
+      "sha256": "f5e7a5457ef331b8c942145a459dd417086721e61540c6c8da8f857e0172a8ce",
+      "liteSha256": "d82782280c84829806b0abde224f5b932ad181ac57c181526dde9412a39aace5"
     },
     {
       "id": "coral_gray_whale",
@@ -1210,7 +1267,8 @@
       "categoryId": "whale_girls",
       "archive": "mascot/coral_gray_whale.zip",
       "preview": "mascot/coral_gray_whale-cover.webp",
-      "sha256": "f7c0ed6950185943299a9ad6fdeba05b7da4b42f8a2a384f1eafa597823aec00"
+      "sha256": "f7c0ed6950185943299a9ad6fdeba05b7da4b42f8a2a384f1eafa597823aec00",
+      "liteSha256": "a37cd0e8535ccd62c802e747c1f390604a1fe2908852030663ea410c003aaee3"
     }
   ],
   "featuredPetIds": [
