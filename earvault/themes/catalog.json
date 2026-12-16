@@ -1,10 +1,9 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 7,
+  "catalogVersion": 8,
   "items": [
     {
       "id": "midnight_sapphire",
-      "requires_rewarded_ad": false,
       "name": "Midnight Sapphire",
       "kind": "style",
       "renderer": "vinyl",
@@ -75,7 +74,6 @@
     },
     {
       "id": "vibrant_splash",
-      "requires_rewarded_ad": true,
       "name": "Vibrant Splash",
       "kind": "style",
       "renderer": "static",
@@ -125,7 +123,7 @@
     },
     {
       "id": "colorful_frenzy",
-      "requires_rewarded_ad": true,
+      "requires_rewarded_ad": false,
       "name": "Colorful Frenzy",
       "kind": "style",
       "renderer": "vinyl",
@@ -188,7 +186,6 @@
     },
     {
       "id": "rose_vinyl",
-      "requires_rewarded_ad": true,
       "name": "Rose Vinyl",
       "kind": "style",
       "renderer": "vinyl",
@@ -251,7 +248,6 @@
     },
     {
       "id": "petal_groove",
-      "requires_rewarded_ad": true,
       "name": "Petal Groove",
       "kind": "style",
       "renderer": "dynamic",
@@ -301,7 +297,7 @@
     },
     {
       "id": "forest_voice",
-      "requires_rewarded_ad": true,
+      "requires_rewarded_ad": false,
       "name": "Forest Voice",
       "kind": "style",
       "renderer": "static",
@@ -401,7 +397,6 @@
     },
     {
       "id": "glacier_aurora",
-      "requires_rewarded_ad": true,
       "name": "Glacier Aurora",
       "kind": "style",
       "renderer": "dynamic",
@@ -451,7 +446,7 @@
     },
     {
       "id": "from_saturn",
-      "requires_rewarded_ad": true,
+      "requires_rewarded_ad": false,
       "name": "From Saturn",
       "kind": "style",
       "renderer": "vinyl",
@@ -514,7 +509,6 @@
     },
     {
       "id": "coral_sky",
-      "requires_rewarded_ad": true,
       "name": "Coral Sky",
       "kind": "style",
       "renderer": "round",
@@ -577,7 +571,7 @@
     },
     {
       "id": "aqua_grid",
-      "requires_rewarded_ad": true,
+      "requires_rewarded_ad": false,
       "name": "Aqua Grid",
       "kind": "style",
       "renderer": "round",
@@ -635,7 +629,6 @@
     },
     {
       "id": "cybernetics",
-      "requires_rewarded_ad": true,
       "name": "Cybernetics",
       "kind": "style",
       "renderer": "static",
@@ -735,7 +728,7 @@
     },
     {
       "id": "kitty_spin",
-      "requires_rewarded_ad": true,
+      "requires_rewarded_ad": false,
       "name": "Kitty Spin",
       "kind": "style",
       "renderer": "dynamic",
@@ -785,7 +778,6 @@
     },
     {
       "id": "cityscape",
-      "requires_rewarded_ad": true,
       "name": "Cityscape",
       "kind": "style",
       "renderer": "round",
@@ -843,7 +835,7 @@
     },
     {
       "id": "lavender_field",
-      "requires_rewarded_ad": true,
+      "requires_rewarded_ad": false,
       "name": "Lavender Field",
       "kind": "style",
       "renderer": "static",
@@ -893,7 +885,7 @@
     },
     {
       "id": "music_lab",
-      "requires_rewarded_ad": true,
+      "requires_rewarded_ad": false,
       "name": "Music Lab",
       "kind": "style",
       "renderer": "round",
@@ -951,7 +943,6 @@
     },
     {
       "id": "embrace_music",
-      "requires_rewarded_ad": true,
       "name": "Embrace Music",
       "kind": "style",
       "renderer": "round",
@@ -1059,7 +1050,6 @@
     },
     {
       "id": "lunar_vinyl",
-      "requires_rewarded_ad": true,
       "name": "Lunar Vinyl",
       "kind": "style",
       "renderer": "dynamic",
@@ -1109,7 +1099,7 @@
     },
     {
       "id": "sonic_boom",
-      "requires_rewarded_ad": true,
+      "requires_rewarded_ad": false,
       "name": "Sonic Boom",
       "kind": "style",
       "renderer": "vinyl",
@@ -1172,7 +1162,7 @@
     },
     {
       "id": "deep_space",
-      "requires_rewarded_ad": true,
+      "requires_rewarded_ad": false,
       "name": "Deep Space",
       "kind": "style",
       "renderer": "dynamic",
@@ -1222,7 +1212,6 @@
     },
     {
       "id": "music_planet",
-      "requires_rewarded_ad": true,
       "name": "Music Planet",
       "kind": "style",
       "renderer": "vinyl",
@@ -1285,7 +1274,7 @@
     },
     {
       "id": "starlight_city",
-      "requires_rewarded_ad": true,
+      "requires_rewarded_ad": false,
       "name": "Starlight City",
       "kind": "style",
       "renderer": "round",
@@ -1398,7 +1387,6 @@
     },
     {
       "id": "crimson_moon",
-      "requires_rewarded_ad": true,
       "name": "Crimson Moon",
       "kind": "style",
       "renderer": "round",
@@ -1456,7 +1444,7 @@
     },
     {
       "id": "electric_night",
-      "requires_rewarded_ad": true,
+      "requires_rewarded_ad": false,
       "name": "Electric Night",
       "kind": "style",
       "renderer": "round",
@@ -1514,7 +1502,7 @@
     },
     {
       "id": "pumpkin_spell",
-      "requires_rewarded_ad": true,
+      "requires_rewarded_ad": false,
       "name": "Pumpkin Spell",
       "kind": "style",
       "renderer": "dynamic",
@@ -1564,7 +1552,7 @@
     },
     {
       "id": "trick_or_treat",
-      "requires_rewarded_ad": true,
+      "requires_rewarded_ad": false,
       "name": "Trick or Treat",
       "kind": "style",
       "renderer": "round",
@@ -1622,7 +1610,6 @@
     },
     {
       "id": "pumpkin_patch",
-      "requires_rewarded_ad": true,
       "name": "Pumpkin Patch",
       "kind": "style",
       "renderer": "static",
@@ -1722,7 +1709,7 @@
     },
     {
       "id": "midnight_mischief",
-      "requires_rewarded_ad": true,
+      "requires_rewarded_ad": false,
       "name": "Midnight Mischief",
       "kind": "style",
       "renderer": "round",
@@ -1823,7 +1810,8 @@
           "bytes": 3431325,
           "sha256": "753ac689b19ef0aa8a589c075ef5191c40ddb10d51027ff1a1a53a3ca44e3730"
         }
-      }
+      },
+      "requires_rewarded_ad": false
     },
     {
       "id": "wallpaper_03",
@@ -1865,7 +1853,8 @@
           "bytes": 3041014,
           "sha256": "e3158f3be898d568db2418cd424afec50f5917964cb459cef3e3ff1b2e23dcee"
         }
-      }
+      },
+      "requires_rewarded_ad": false
     },
     {
       "id": "wallpaper_05",
@@ -1886,7 +1875,8 @@
           "bytes": 6275711,
           "sha256": "3e5a11ca6d881d1363f3fda76b38074644c3bf8f3478496c4fe270b6f6949755"
         }
-      }
+      },
+      "requires_rewarded_ad": true
     },
     {
       "id": "wallpaper_06",
@@ -1928,7 +1918,8 @@
           "bytes": 3789315,
           "sha256": "806b9f0f63f8856481b12a2b902a72cf0d6c8d6f2288aac0bcfcda4a087ed1bb"
         }
-      }
+      },
+      "requires_rewarded_ad": false
     },
     {
       "id": "wallpaper_08",
@@ -1949,7 +1940,8 @@
           "bytes": 2113651,
           "sha256": "b083c2b9eebd9d6a69e2568eb8f3da86f3030cbab570fb9808e5901e338a8e25"
         }
-      }
+      },
+      "requires_rewarded_ad": false
     },
     {
       "id": "wallpaper_09",
@@ -1991,7 +1983,8 @@
           "bytes": 565779,
           "sha256": "1c7a338c4e9bc4da9c404d6ed8aeeb61626b3ecd0ae4b76031174dc13055ad15"
         }
-      }
+      },
+      "requires_rewarded_ad": false
     },
     {
       "id": "wallpaper_11",
@@ -2012,7 +2005,8 @@
           "bytes": 561850,
           "sha256": "156b2b847bbcff3c8ac70afd2e37527c102649628ada37ab6a723f443a2254e1"
         }
-      }
+      },
+      "requires_rewarded_ad": true
     },
     {
       "id": "wallpaper_12",
@@ -2054,7 +2048,8 @@
           "bytes": 395570,
           "sha256": "b26af1c0a8343fdd5e1d0204dd776181ea9269016298582e22307abb7980c3bd"
         }
-      }
+      },
+      "requires_rewarded_ad": false
     },
     {
       "id": "wallpaper_14",
@@ -2075,7 +2070,8 @@
           "bytes": 590002,
           "sha256": "4440331b83178abc37c4eb2cb6bb646663de87b91de21165e707e4af22cb876b"
         }
-      }
+      },
+      "requires_rewarded_ad": false
     },
     {
       "id": "wallpaper_15",
@@ -2117,7 +2113,8 @@
           "bytes": 555392,
           "sha256": "ac165736e2cc41784214220e7354a6f4e1ad201c5b873022d650b1fc1877c8b8"
         }
-      }
+      },
+      "requires_rewarded_ad": false
     },
     {
       "id": "wallpaper_17",
@@ -2138,7 +2135,8 @@
           "bytes": 676765,
           "sha256": "2a78fd7c2c31c5fd4defa6aa1b621815b211f4e574fe133939078831e96b1a08"
         }
-      }
+      },
+      "requires_rewarded_ad": true
     },
     {
       "id": "wallpaper_18",
@@ -2185,7 +2183,8 @@
           "bytes": 63910,
           "sha256": "2d75be69a3428776dfc5cf5ae8374df5fbd01540245cf97b3452454f06a0e8df"
         }
-      }
+      },
+      "requires_rewarded_ad": false
     },
     {
       "id": "background_winter_cottage",
@@ -2237,7 +2236,8 @@
           "bytes": 43564,
           "sha256": "ab8b0ba9edcddd600515351028b33167a0be422f67c75316fc0193dc65e95efc"
         }
-      }
+      },
+      "requires_rewarded_ad": false
     },
     {
       "id": "background_guitar_girl",
@@ -2263,7 +2263,8 @@
           "bytes": 44757,
           "sha256": "e34a99113607c862fc1a53e451f7e1c1656f77238a12f3d4079c143de1c8fbf7"
         }
-      }
+      },
+      "requires_rewarded_ad": false
     },
     {
       "id": "background_kitty_spin",
@@ -2315,7 +2316,8 @@
           "bytes": 47240,
           "sha256": "08adb9343d6f96f9ac7659c616dc8af841c1a5198fd20ff44590e2728044f28a"
         }
-      }
+      },
+      "requires_rewarded_ad": true
     },
     {
       "id": "background_deep_space",
@@ -2341,7 +2343,8 @@
           "bytes": 41450,
           "sha256": "d39f107c391b79a40f24885bb6635311e83c975c0f33798f19d7a9bf5b7249f4"
         }
-      }
+      },
+      "requires_rewarded_ad": false
     },
     {
       "id": "background_vinyl_sunset",
@@ -2393,7 +2396,8 @@
           "bytes": 46128,
           "sha256": "2ddce05317aa7770422bca34282e00c363324472a661aa1d522e4683015f3bd8"
         }
-      }
+      },
+      "requires_rewarded_ad": false
     },
     {
       "id": "colorful_flows",
@@ -2429,7 +2433,8 @@
           "bytes": 8830,
           "sha256": "14f05c449d34d55a7753116bc9e6938b3168043f6725b06b35bb6ac5d02f139d"
         }
-      }
+      },
+      "requires_rewarded_ad": false
     },
     {
       "id": "green_column",
@@ -2465,7 +2470,8 @@
           "bytes": 15102,
           "sha256": "67b28bb5cd09edfc2905b53dcdb8b528dfc4d8ccb75f3ab43423adeea5dfbbff"
         }
-      }
+      },
+      "requires_rewarded_ad": false
     },
     {
       "id": "colorful_column",
@@ -2483,7 +2489,8 @@
           "bytes": 9478,
           "sha256": "36999bcc34f4d213f13df63d24c899e89c1d29646cd3732fd8edca4b90f6f5d7"
         }
-      }
+      },
+      "requires_rewarded_ad": true
     },
     {
       "id": "blue_bubble",
@@ -2519,7 +2526,8 @@
           "bytes": 18254,
           "sha256": "51441be15574bbe0ce5fafb504f7fe130329b4404701c2a4522daf7f7da9251e"
         }
-      }
+      },
+      "requires_rewarded_ad": false
     },
     {
       "id": "pink_bubble",
@@ -2555,7 +2563,8 @@
           "bytes": 10968,
           "sha256": "5025a30710351883e7f77e1b1f8a550f888afe73d5b8c326fb9744592c1358ff"
         }
-      }
+      },
+      "requires_rewarded_ad": false
     },
     {
       "id": "all_round",
@@ -2573,7 +2582,8 @@
           "bytes": 17338,
           "sha256": "a21cb1be5dd0758cc610a8b46c1e6c1f57d06e505fdd41ba7c6a532bfeecdd70"
         }
-      }
+      },
+      "requires_rewarded_ad": false
     },
     {
       "id": "fire_wave",
@@ -2609,7 +2619,8 @@
           "bytes": 12554,
           "sha256": "5663e54f7c5b93c905a8a9a3a60d5e2bbdd76680222e7fc2dca65059a3b76125"
         }
-      }
+      },
+      "requires_rewarded_ad": true
     },
     {
       "id": "wave_line",
@@ -2627,7 +2638,8 @@
           "bytes": 13524,
           "sha256": "ed47df74eeadb11bf205730e5be8b53e62127258e65a66e57cd09f3bb8a6ed40"
         }
-      }
+      },
+      "requires_rewarded_ad": false
     },
     {
       "id": "lights_one",

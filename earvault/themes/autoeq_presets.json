@@ -84,7 +84,8 @@
         "q": 1.41,
         "gain": 8.0
       }
-    ]
+    ],
+    "requires_rewarded_ad": false
   },
   {
     "index": 3,
@@ -136,8 +137,7 @@
         "gain": 1.1
       }
     ],
-    "model_id": "oppo_enco_x2",
-    "requires_rewarded_ad": true
+    "model_id": "oppo_enco_x2"
   },
   {
     "index": 4,
@@ -188,7 +188,8 @@
         "q": 1.2,
         "gain": 0.1
       }
-    ]
+    ],
+    "requires_rewarded_ad": false
   },
   {
     "index": 5,
@@ -541,7 +542,8 @@
         "q": 2.17,
         "gain": -3.1
       }
-    ]
+    ],
+    "requires_rewarded_ad": false
   },
   {
     "index": 11,
@@ -599,7 +601,7 @@
       }
     ],
     "model_id": "apple_airpods_max",
-    "requires_rewarded_ad": true
+    "requires_rewarded_ad": false
   },
   {
     "index": 12,
@@ -853,8 +855,7 @@
       }
     ],
     "index": 15,
-    "model_id": "sony_wh1000xm5",
-    "requires_rewarded_ad": true
+    "model_id": "sony_wh1000xm5"
   },
   {
     "index": 16,
@@ -971,7 +972,8 @@
         "q": 0.38,
         "gain": -11.2
       }
-    ]
+    ],
+    "requires_rewarded_ad": false
   },
   {
     "index": 18,
@@ -1103,8 +1105,7 @@
       }
     ],
     "index": 19,
-    "model_id": "sennheiser_hd560s",
-    "requires_rewarded_ad": true
+    "model_id": "sennheiser_hd560s"
   },
   {
     "index": 20,
@@ -1165,7 +1166,8 @@
         "q": 2.44,
         "gain": 0.7
       }
-    ]
+    ],
+    "requires_rewarded_ad": false
   },
   {
     "index": 21,
@@ -1226,7 +1228,8 @@
         "q": 0.44,
         "gain": -11.7
       }
-    ]
+    ],
+    "requires_rewarded_ad": false
   },
   {
     "index": 22,
@@ -1533,7 +1536,8 @@
         "q": 5.96,
         "gain": 2.4
       }
-    ]
+    ],
+    "requires_rewarded_ad": false
   },
   {
     "index": 27,
@@ -1589,7 +1593,8 @@
         "q": 0.84,
         "gain": 1.4
       }
-    ]
+    ],
+    "requires_rewarded_ad": false
   },
   {
     "index": 28,
@@ -1711,7 +1716,8 @@
         "q": 2.27,
         "gain": 2.9
       }
-    ]
+    ],
+    "requires_rewarded_ad": false
   },
   {
     "index": 30,
@@ -1828,7 +1834,8 @@
         "q": 3.79,
         "gain": -2.5
       }
-    ]
+    ],
+    "requires_rewarded_ad": true
   },
   {
     "index": 32,
@@ -1950,7 +1957,8 @@
         "q": 4.3,
         "gain": 2.0
       }
-    ]
+    ],
+    "requires_rewarded_ad": false
   },
   {
     "index": 34,
@@ -2133,7 +2141,8 @@
         "q": 0.52,
         "gain": -10.4
       }
-    ]
+    ],
+    "requires_rewarded_ad": false
   },
   {
     "index": 37,
@@ -2255,7 +2264,8 @@
         "q": 6.09,
         "gain": -3.4
       }
-    ]
+    ],
+    "requires_rewarded_ad": true
   },
   {
     "index": 39,
@@ -2316,7 +2326,8 @@
         "q": 5.25,
         "gain": 2.5
       }
-    ]
+    ],
+    "requires_rewarded_ad": false
   },
   {
     "index": 40,
@@ -2449,7 +2460,7 @@
     ],
     "index": 41,
     "model_id": "sony_wh1000xm5",
-    "requires_rewarded_ad": true
+    "requires_rewarded_ad": false
   },
   {
     "index": 42,
@@ -2637,7 +2648,6 @@
       }
     ],
     "index": 44,
-    "model_id": "sennheiser_hd560s",
-    "requires_rewarded_ad": true
+    "model_id": "sennheiser_hd560s"
   }
 ]
