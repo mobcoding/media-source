@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 8,
+  "catalogVersion": 9,
   "items": [
     {
       "id": "midnight_sapphire",
@@ -287,6 +287,11 @@
           "path": "styles/petal_groove/v1/previous.webp",
           "bytes": 7022,
           "sha256": "9296c4f277ab49a350b89692afebea77838b2ea945e698f74cb7c34994f79386"
+        },
+        "preview_video": {
+          "path": "posters/petal_groove/preview_66bbf12a237b410e.mp4",
+          "bytes": 225214,
+          "sha256": "66bbf12a237b410e9bc9b1d544bfa5a0a64025ad276b6a8419e6bee15201a854"
         }
       },
       "thumbnail": {
@@ -387,6 +392,11 @@
           "path": "styles/winter_cottage/v1/previous.webp",
           "bytes": 7470,
           "sha256": "9e99d377ebeca3017711fdec95ef68403f0a2dbb5b7fe91d5e9cd8cec8c4db94"
+        },
+        "preview_video": {
+          "path": "posters/winter_cottage/preview_a5d73592bfecdf16.mp4",
+          "bytes": 228312,
+          "sha256": "a5d73592bfecdf16bc3ec778528ce9d8cdea346ead2baf976d317e64d205f5fc"
         }
       },
       "thumbnail": {
@@ -436,6 +446,11 @@
           "path": "styles/glacier_aurora/v1/previous.webp",
           "bytes": 3998,
           "sha256": "7ab7fad36ab9a4f6ca37ac019fabfd571a27f141318a9a6f656fc379253cab11"
+        },
+        "preview_video": {
+          "path": "posters/glacier_aurora/preview_285d3f158745edc1.mp4",
+          "bytes": 409467,
+          "sha256": "285d3f158745edc1843aeb54ee7ab9da23827bc3919336595e238a34f8400f8e"
         }
       },
       "thumbnail": {
@@ -718,6 +733,11 @@
           "path": "styles/guitar_girl/v1/previous.webp",
           "bytes": 3324,
           "sha256": "2de592655537ecaaa93e6a296e2c3fcf46ad99197188d4898e0157adc36d8d56"
+        },
+        "preview_video": {
+          "path": "posters/guitar_girl/preview_1f716d453708b0d1.mp4",
+          "bytes": 930419,
+          "sha256": "1f716d453708b0d16daa1eab7475174317d599b5285dbb875cdd47eb6225fd84"
         }
       },
       "thumbnail": {
@@ -768,6 +788,11 @@
           "path": "styles/kitty_spin/v1/previous.webp",
           "bytes": 1570,
           "sha256": "916c88c7858b4bce8c8accdb30577393cd4fcae66fa0716f298af8f558302807"
+        },
+        "preview_video": {
+          "path": "posters/kitty_spin/preview_fd1a09ec8d991b52.mp4",
+          "bytes": 376352,
+          "sha256": "fd1a09ec8d991b5295135fd5a66ebcc69810e0ba20cea5917affaedaa0e7488d"
         }
       },
       "thumbnail": {
@@ -1089,6 +1114,11 @@
           "path": "styles/lunar_vinyl/v1/previous.webp",
           "bytes": 3312,
           "sha256": "0729b8947b5ecda6e7cfcfb664b6f2679eeafd5712087ec4a2004ac7ab06cb98"
+        },
+        "preview_video": {
+          "path": "posters/lunar_vinyl/preview_b5b114ab014b3f77.mp4",
+          "bytes": 497610,
+          "sha256": "b5b114ab014b3f770fd4cac36d068f14346c0ce79bc55297c9672ec9accb782f"
         }
       },
       "thumbnail": {
@@ -1202,6 +1232,11 @@
           "path": "styles/deep_space/v1/previous.webp",
           "bytes": 3414,
           "sha256": "4aacfebe1a998c38aa07b9f8ab5870b4bc480bc6d2a6e2f5e0b1fa3dbbc9ee71"
+        },
+        "preview_video": {
+          "path": "posters/deep_space/preview_ebc5b01dbb895918.mp4",
+          "bytes": 1879874,
+          "sha256": "ebc5b01dbb89591898888fe67d9ceb7f257379490c322d1f8684acff077a0095"
         }
       },
       "thumbnail": {
@@ -1377,6 +1412,11 @@
           "path": "styles/vinyl_sunset/v1/previous.webp",
           "bytes": 2522,
           "sha256": "e244df00d05849a8465c7e67e1255dc160c6092faec2c3fb817a66e21fc41e7d"
+        },
+        "preview_video": {
+          "path": "posters/vinyl_sunset/preview_392cf70ea2bb3ace.mp4",
+          "bytes": 437627,
+          "sha256": "392cf70ea2bb3ace9e7b7fe6b3830b3d9929ebfc40af5d8203ab8e90d93f3a17"
         }
       },
       "thumbnail": {
@@ -1542,6 +1582,11 @@
           "path": "styles/pumpkin_spell/v1/previous.webp",
           "bytes": 3286,
           "sha256": "22c3bcabcf4ae790663e2cd2afa79bf635c5f7670f5a5525ef94b141941405ac"
+        },
+        "preview_video": {
+          "path": "posters/pumpkin_spell/preview_48309815df8329cc.mp4",
+          "bytes": 927185,
+          "sha256": "48309815df8329cc435eaa1820ba5fbf3f8f05bd222ba0ef5d37a7cc2062fc93"
         }
       },
       "thumbnail": {
@@ -2182,6 +2227,11 @@
           "path": "styles/petal_groove/v1/background_poster.jpg",
           "bytes": 63910,
           "sha256": "2d75be69a3428776dfc5cf5ae8374df5fbd01540245cf97b3452454f06a0e8df"
+        },
+        "preview_video": {
+          "path": "posters/background_petal_groove/preview_fba7ccef698dfff6.mp4",
+          "bytes": 235601,
+          "sha256": "fba7ccef698dfff6cc041aef36c62b809cc8664cd5a29e270d4d2092efe735a1"
         }
       },
       "requires_rewarded_ad": false
@@ -2209,6 +2259,11 @@
           "path": "styles/winter_cottage/v1/background_poster.jpg",
           "bytes": 35017,
           "sha256": "9d724900934afbbbb8e6ae59a741d2b51b57bc24da8d6f31b5c15d875d1d10c9"
+        },
+        "preview_video": {
+          "path": "posters/background_winter_cottage/preview_1a17740c58034378.mp4",
+          "bytes": 234405,
+          "sha256": "1a17740c580343783032091607bb8711bcdad7cde31110ede5720b5416da4975"
         }
       }
     },
@@ -2235,6 +2290,11 @@
           "path": "styles/glacier_aurora/v1/background_poster.jpg",
           "bytes": 43564,
           "sha256": "ab8b0ba9edcddd600515351028b33167a0be422f67c75316fc0193dc65e95efc"
+        },
+        "preview_video": {
+          "path": "posters/background_glacier_aurora/preview_29599e7099c5cef0.mp4",
+          "bytes": 424972,
+          "sha256": "29599e7099c5cef00c4e058e41d6117573e554dfa79051f4d78c6d33c8951cf1"
         }
       },
       "requires_rewarded_ad": false
@@ -2262,6 +2322,11 @@
           "path": "styles/guitar_girl/v1/background_poster.jpg",
           "bytes": 44757,
           "sha256": "e34a99113607c862fc1a53e451f7e1c1656f77238a12f3d4079c143de1c8fbf7"
+        },
+        "preview_video": {
+          "path": "posters/background_guitar_girl/preview_58b28b865b7274f7.mp4",
+          "bytes": 857027,
+          "sha256": "58b28b865b7274f785445f5bc3d50b39d41e94037620cfadfe764b4a0a80ca2c"
         }
       },
       "requires_rewarded_ad": false
@@ -2289,6 +2354,11 @@
           "path": "styles/kitty_spin/v1/background_poster.jpg",
           "bytes": 52787,
           "sha256": "4b03e1589671beacb344ec25f7e4aa6aa19f1fc2b13622da39b12077b507d857"
+        },
+        "preview_video": {
+          "path": "posters/background_kitty_spin/preview_c6f73cd58fb60a80.mp4",
+          "bytes": 391927,
+          "sha256": "c6f73cd58fb60a80666fe66933fad794a8fc34baa9604c9aba875eaa17592e25"
         }
       }
     },
@@ -2315,6 +2385,11 @@
           "path": "styles/lunar_vinyl/v1/background_poster.jpg",
           "bytes": 47240,
           "sha256": "08adb9343d6f96f9ac7659c616dc8af841c1a5198fd20ff44590e2728044f28a"
+        },
+        "preview_video": {
+          "path": "posters/background_lunar_vinyl/preview_b0ae955c5624baff.mp4",
+          "bytes": 489886,
+          "sha256": "b0ae955c5624baff9118a51877d1c7c14a932394a12f9ab80b69650c38ae4396"
         }
       },
       "requires_rewarded_ad": true
@@ -2342,6 +2417,11 @@
           "path": "styles/deep_space/v1/background_poster.jpg",
           "bytes": 41450,
           "sha256": "d39f107c391b79a40f24885bb6635311e83c975c0f33798f19d7a9bf5b7249f4"
+        },
+        "preview_video": {
+          "path": "posters/background_deep_space/preview_077f4b5223287076.mp4",
+          "bytes": 1933847,
+          "sha256": "077f4b5223287076435361fbdb3813897c12f9bcf4ae196db0069b432a9bb77d"
         }
       },
       "requires_rewarded_ad": false
@@ -2369,6 +2449,11 @@
           "path": "styles/vinyl_sunset/v1/background_poster.jpg",
           "bytes": 25949,
           "sha256": "be3b4ce9b68c9219feae11fef93f279c8ebed50dd2e6c06880d5c685f63191c2"
+        },
+        "preview_video": {
+          "path": "posters/background_vinyl_sunset/preview_6f63960338f8e95a.mp4",
+          "bytes": 472213,
+          "sha256": "6f63960338f8e95afa3089b7beffdb33572a5f9a3c0280d9cd24a966dd08acf6"
         }
       }
     },
@@ -2395,6 +2480,11 @@
           "path": "styles/pumpkin_spell/v1/background_poster.jpg",
           "bytes": 46128,
           "sha256": "2ddce05317aa7770422bca34282e00c363324472a661aa1d522e4683015f3bd8"
+        },
+        "preview_video": {
+          "path": "posters/background_pumpkin_spell/preview_a16da3a6cdc7e96b.mp4",
+          "bytes": 993566,
+          "sha256": "a16da3a6cdc7e96b24a219344d0965875a6994647b3413bf71012304042a91d3"
         }
       },
       "requires_rewarded_ad": false
