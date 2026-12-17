@@ -1,7 +1,335 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 9,
+  "catalogVersion": 10,
   "items": [
+    {
+      "id": "crystal_rose",
+      "name": "玫瑰晶盘",
+      "kind": "style",
+      "renderer": "vinyl",
+      "version": 1,
+      "parameters": {
+        "studioLight": false,
+        "showCover": true,
+        "labelEllipse": [
+          0.5,
+          0.335,
+          0.44166666666666665,
+          0.19875,
+          0
+        ]
+      },
+      "assets": {
+        "background": {
+          "path": "styles/crystal_rose/background.webp",
+          "bytes": 150608,
+          "sha256": "f2cbb45696b7dfb0e420aaf8b0525d47b4d355d1bf1b590f4b3452e30f24dc1d"
+        },
+        "preview": {
+          "path": "styles/crystal_rose/preview.webp",
+          "sha256": "ae5831e683d6b6e459c9295428ae188c25bf90a010270c7a7c93065932322584",
+          "bytes": 73320
+        },
+        "play": {
+          "path": "styles/crystal_rose/play.webp",
+          "bytes": 2958,
+          "sha256": "b0b8cbedd876be5c486ec55c7cb8ee458f2572925f4da0321c5692cd92717d62"
+        },
+        "pause": {
+          "path": "styles/crystal_rose/pause.webp",
+          "bytes": 2284,
+          "sha256": "c0458e16062721301dd613c44225da0428b89f932b84188b7f3670b5dbd12c47"
+        },
+        "previous": {
+          "path": "styles/crystal_rose/previous.webp",
+          "bytes": 864,
+          "sha256": "a35767cb693199d04fe1a89a3bc4b04b99fa0fcc5c9f8930d8007469b395e64d"
+        },
+        "next": {
+          "path": "styles/crystal_rose/next.webp",
+          "bytes": 898,
+          "sha256": "37f1c4a9bb43a503d1e3ff8d4c226f949095a8a5abca4ff3639179406ea7012f"
+        },
+        "preview_video": {
+          "path": "styles/crystal_rose/preview.mp4",
+          "sha256": "3819e04e033bd9ec9e4d0749a19028e14f4e3208a9fe70abfb752a540f9b370b",
+          "bytes": 334265
+        }
+      },
+      "thumbnail": {
+        "path": "styles/crystal_rose/thumbnail.webp",
+        "sha256": "3099f4d66193eae16d77b5e5fd444fb59c37f05fb20239fc0b1f45aa6540d790",
+        "bytes": 26270
+      }
+    },
+    {
+      "id": "highway_cassette",
+      "name": "公路磁带",
+      "kind": "style",
+      "renderer": "dynamic",
+      "version": 1,
+      "parameters": {
+        "studioLight": false
+      },
+      "assets": {
+        "background": {
+          "path": "styles/highway_cassette/background.webp",
+          "bytes": 152172,
+          "sha256": "e73b513e3253b8797d12720bf43a5abf113690a2f0675a409bf2b7b8ebbf2f57"
+        },
+        "preview": {
+          "path": "styles/highway_cassette/preview.webp",
+          "sha256": "5912681581e112719ee3553cfada29730a2c992e1cfd92fc88bd96d41135986c",
+          "bytes": 86110
+        },
+        "play": {
+          "path": "styles/highway_cassette/play.webp",
+          "bytes": 2176,
+          "sha256": "68e59cac0663a5446917722e6ddf60bc51b55894a50224c8a5d271be5f1de318"
+        },
+        "pause": {
+          "path": "styles/highway_cassette/pause.webp",
+          "bytes": 1534,
+          "sha256": "d4374da272098fd3d47c622fc65ea29d255fd16d9f29b93420056b2186b6d396"
+        },
+        "previous": {
+          "path": "styles/highway_cassette/previous.webp",
+          "bytes": 864,
+          "sha256": "a35767cb693199d04fe1a89a3bc4b04b99fa0fcc5c9f8930d8007469b395e64d"
+        },
+        "next": {
+          "path": "styles/highway_cassette/next.webp",
+          "bytes": 898,
+          "sha256": "37f1c4a9bb43a503d1e3ff8d4c226f949095a8a5abca4ff3639179406ea7012f"
+        },
+        "background_video": {
+          "path": "styles/highway_cassette/motion.mp4",
+          "bytes": 272136,
+          "sha256": "0a2fefe1c5386cb7cba7f681a5c02c1e80f2e0e15b61f4472db8d0c86975b1a0"
+        },
+        "preview_video": {
+          "path": "styles/highway_cassette/preview.mp4",
+          "sha256": "b35b3893aafadf36e61cee6befb6a2153726b579fcea9cdc3e9564e7d973fbc8",
+          "bytes": 163036
+        }
+      },
+      "thumbnail": {
+        "path": "styles/highway_cassette/thumbnail.webp",
+        "sha256": "9a4071310007e1a4acdc413d037f191fc8a46611e207275f5e0c01cc99dc1323",
+        "bytes": 35236
+      }
+    },
+    {
+      "id": "eclipse_horizon",
+      "name": "日蚀之境",
+      "kind": "style",
+      "renderer": "static",
+      "version": 1,
+      "parameters": {
+        "studioLight": false
+      },
+      "assets": {
+        "background": {
+          "path": "styles/eclipse_horizon/background.webp",
+          "bytes": 146476,
+          "sha256": "25f5b6dfc1dd1b1f4bce6b3da21078adfbb0f4130d73c156ac5a15f94201a30b"
+        },
+        "preview": {
+          "path": "styles/eclipse_horizon/preview.webp",
+          "sha256": "47d6ccac27b522e46b0367dd0b4f3734713f26372280715f4a87bdd6e546f4f1",
+          "bytes": 69108
+        },
+        "play": {
+          "path": "styles/eclipse_horizon/play.webp",
+          "bytes": 3634,
+          "sha256": "3520f0c2161be99ef4799a1ec79ed1b2a873ed008ebced4d4b26019ccccb6f20"
+        },
+        "pause": {
+          "path": "styles/eclipse_horizon/pause.webp",
+          "bytes": 2956,
+          "sha256": "7b6f2b29d99fd377cf0fa34b77408127817c1d862fba1231202691f949b0ae63"
+        },
+        "previous": {
+          "path": "styles/eclipse_horizon/previous.webp",
+          "bytes": 864,
+          "sha256": "a35767cb693199d04fe1a89a3bc4b04b99fa0fcc5c9f8930d8007469b395e64d"
+        },
+        "next": {
+          "path": "styles/eclipse_horizon/next.webp",
+          "bytes": 898,
+          "sha256": "37f1c4a9bb43a503d1e3ff8d4c226f949095a8a5abca4ff3639179406ea7012f"
+        }
+      },
+      "thumbnail": {
+        "path": "styles/eclipse_horizon/thumbnail.webp",
+        "sha256": "5e3b66cfe503afebcb8b8582e103293642b9b514ef1c7e9060411c5becbfbb1e",
+        "bytes": 25658
+      }
+    },
+    {
+      "id": "cloud_dive",
+      "name": "云上潜航",
+      "kind": "style",
+      "renderer": "vinyl",
+      "version": 1,
+      "parameters": {
+        "studioLight": false,
+        "showCover": true,
+        "labelEllipse": [
+          0.5,
+          0.3075,
+          0.5666666666666667,
+          0.255,
+          0
+        ]
+      },
+      "assets": {
+        "background": {
+          "path": "styles/cloud_dive/background.webp",
+          "bytes": 180168,
+          "sha256": "84af39416986bc423b60b03cce1dcdcdc01252d24f2e3f3c4533f37c3dba6f17"
+        },
+        "preview": {
+          "path": "styles/cloud_dive/preview.webp",
+          "sha256": "e4face70c338e841206d7127b8b4451333bf976cd9c53f7c631132e6db70641e",
+          "bytes": 94402
+        },
+        "play": {
+          "path": "styles/cloud_dive/play.webp",
+          "bytes": 3552,
+          "sha256": "b51e3c0e93229b6ed47838539c36b587b801c2c5fff8e155894db2f5d554e894"
+        },
+        "pause": {
+          "path": "styles/cloud_dive/pause.webp",
+          "bytes": 2952,
+          "sha256": "9149c590e5db9f88b495791661ed372c74cad9fc99c9e727e59a65a3addab211"
+        },
+        "previous": {
+          "path": "styles/cloud_dive/previous.webp",
+          "bytes": 864,
+          "sha256": "a35767cb693199d04fe1a89a3bc4b04b99fa0fcc5c9f8930d8007469b395e64d"
+        },
+        "next": {
+          "path": "styles/cloud_dive/next.webp",
+          "bytes": 898,
+          "sha256": "37f1c4a9bb43a503d1e3ff8d4c226f949095a8a5abca4ff3639179406ea7012f"
+        },
+        "preview_video": {
+          "path": "styles/cloud_dive/preview.mp4",
+          "sha256": "3bf6117313126f7aebba2806b6019fac63c96df7cfbd49ea3a770f6028ea8755",
+          "bytes": 445269
+        }
+      },
+      "thumbnail": {
+        "path": "styles/cloud_dive/thumbnail.webp",
+        "sha256": "aba6bf6ca7e532f842d4ae46e0bcc06a0a60c36c6a2732c9513a65a2e96c0075",
+        "bytes": 37608
+      }
+    },
+    {
+      "id": "neon_film",
+      "name": "霓虹胶片",
+      "kind": "style",
+      "renderer": "static",
+      "version": 1,
+      "parameters": {
+        "studioLight": false
+      },
+      "assets": {
+        "background": {
+          "path": "styles/neon_film/background.webp",
+          "bytes": 176922,
+          "sha256": "e67fc8300c81d05c917598210b9b65b0a87d68329620ddaf4efe231978c951af"
+        },
+        "preview": {
+          "path": "styles/neon_film/preview.webp",
+          "sha256": "f5d7c278e4f6925e64975eb012a12e84df8690bb176e2d76aa7c44010209d711",
+          "bytes": 76464
+        },
+        "play": {
+          "path": "styles/neon_film/play.webp",
+          "bytes": 3490,
+          "sha256": "e993e13ba1d243a644b1acd25de8b16b6c6f5c294463be3c79601e9f7dbc8bd9"
+        },
+        "pause": {
+          "path": "styles/neon_film/pause.webp",
+          "bytes": 2892,
+          "sha256": "e4b3e0ed75907e8efbb7353538e3d515defff4376b6f45fc4c0877c1ddc98018"
+        },
+        "previous": {
+          "path": "styles/neon_film/previous.webp",
+          "bytes": 864,
+          "sha256": "a35767cb693199d04fe1a89a3bc4b04b99fa0fcc5c9f8930d8007469b395e64d"
+        },
+        "next": {
+          "path": "styles/neon_film/next.webp",
+          "bytes": 898,
+          "sha256": "37f1c4a9bb43a503d1e3ff8d4c226f949095a8a5abca4ff3639179406ea7012f"
+        }
+      },
+      "thumbnail": {
+        "path": "styles/neon_film/thumbnail.webp",
+        "sha256": "97a8029c976b5db4e58a831acbdb5a509589c38e42b25a008494c2d6698f534b",
+        "bytes": 28396
+      }
+    },
+    {
+      "id": "polar_spectrum",
+      "name": "极地光谱",
+      "kind": "style",
+      "renderer": "dynamic",
+      "version": 1,
+      "parameters": {
+        "studioLight": false
+      },
+      "assets": {
+        "background": {
+          "path": "styles/polar_spectrum/background.webp",
+          "bytes": 228502,
+          "sha256": "c2f2f8a9951d8971e1162b67a4d76d7bd87fd26869ea6510db2d23df90c67400"
+        },
+        "preview": {
+          "path": "styles/polar_spectrum/preview.webp",
+          "sha256": "2cd60f2ce8495906f2daab629ff9ef78fe49efa12a50aa1ade49c7e45446dc19",
+          "bytes": 86572
+        },
+        "play": {
+          "path": "styles/polar_spectrum/play.webp",
+          "bytes": 3322,
+          "sha256": "560365ff8dfeba51e0bb4d92556b148114952d91b498d768caaac85d541b9188"
+        },
+        "pause": {
+          "path": "styles/polar_spectrum/pause.webp",
+          "bytes": 2698,
+          "sha256": "c63dda168eaf56db93a7ec87b61ba6604054a133d342a0d8a401a683702d38e5"
+        },
+        "previous": {
+          "path": "styles/polar_spectrum/previous.webp",
+          "bytes": 864,
+          "sha256": "a35767cb693199d04fe1a89a3bc4b04b99fa0fcc5c9f8930d8007469b395e64d"
+        },
+        "next": {
+          "path": "styles/polar_spectrum/next.webp",
+          "bytes": 898,
+          "sha256": "37f1c4a9bb43a503d1e3ff8d4c226f949095a8a5abca4ff3639179406ea7012f"
+        },
+        "background_video": {
+          "path": "styles/polar_spectrum/motion.mp4",
+          "bytes": 1888871,
+          "sha256": "fda37c40fd84cbc3648864eca421a8ff4fe0488136b6db18080bf0bc8aa62051"
+        },
+        "preview_video": {
+          "path": "styles/polar_spectrum/preview.mp4",
+          "sha256": "6ad3a6c15a61d098fe2d13f3b88592d792decddcac2092eefb47f2de7c8d3ad6",
+          "bytes": 693105
+        }
+      },
+      "thumbnail": {
+        "path": "styles/polar_spectrum/thumbnail.webp",
+        "sha256": "800fa1970436a11cde36e3edd059e51470a65057226dc29a03a5cfdbde6d3bcb",
+        "bytes": 25834
+      }
+    },
     {
       "id": "midnight_sapphire",
       "name": "Midnight Sapphire",
